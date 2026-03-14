@@ -26,6 +26,6 @@ Solo dev project by Alec Bernardy / AJ Dragon Works.
 ## Legal
 Fan project. Not affiliated with GSC Game World.
 Buy the originals on Steam.
-https://store.steampowered.com/bundle/8978/STALKER_Trilogy/
+https://store.steampowered.com/sub/35983/?l=english&cc=de
 
 — Alec Bernardy / AJ Dragon Works
